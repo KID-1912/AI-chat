@@ -1,0 +1,10 @@
+{
+  "name": "ai-chat-vercel",
+  "version": "1.0.0",
+  "description": "ai-chat项目的vercel函数",
+  "scripts": {
+    "serve": "vercel dev"
+  },
+  "author": "kid-1912",
+  "license": "ISC"
+}
